@@ -1,0 +1,8 @@
+.git
+.github
+.gradle
+build
+documentation
+*.mv.db
+src/angular-ui/node_modules
+src/angular-ui/dist
